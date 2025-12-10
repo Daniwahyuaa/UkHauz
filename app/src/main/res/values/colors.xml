@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#0D1B2A</color> <!-- Deep navy blue -->
+    <color name="primary_dark">#0A1520</color>
+    <color name="accent">#C9A227</color> <!-- Elegant gold accent -->
+    <color name="black">#000000</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F8F9FA</color> <!-- Soft off-white -->
+    <color name="image_background">#EDEDED</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="text_hint">#A0A0A0</color>
+
+    <!-- Price Colors -->
+    <color name="price_background">#FFF8E1</color> <!-- Light gold background -->
+    <color name="price_label">#B8901C</color>
+    <color name="price_value">#8C6D1F</color>
+
+    <!-- Stock Colors -->
+    <color name="stock_available">#4CAF50</color>
+    <color name="stock_low">#FFB300</color>
+    <color name="stock_empty">#E53935</color>
+
+    <!-- Button Colors -->
+    <color name="button_buy">#C9A227</color> <!-- Gold -->
+    <color name="button_buy_pressed">#A5851D</color> <!-- Darker gold when pressed -->
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#DCDCDC</color>
+</resources>
